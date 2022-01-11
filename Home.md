@@ -1,4 +1,4 @@
-### Welcome to Karen Kuang's wiki page!
+**Welcome to Karen Kuang's wiki page!**
 
 You can reach me by email at: kareen.kuang@mail.utoronto.ca
 
