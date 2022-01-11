@@ -3,11 +3,8 @@ Welcome to the Karen_Kuang wiki!
 **You can reach me by email at**: kareen.kuang@mail.utoronto.ca
 
 ## BCB420 Submissions
-
-***
-
 * **Course Journals (Due April 8)**
-1. Account Set up
+1. 
 2. Docker Set up 
 
 * **Quiz** on preparatory material **(On Jan 25)**
