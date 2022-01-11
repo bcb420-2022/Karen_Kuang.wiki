@@ -1,0 +1,20 @@
+Welcome to the Karen_Kuang wiki!
+
+**You can reach me by email at**: kareen.kuang@mail.utoronto.ca
+
+## BCB420 Submissions
+
+***
+
+* **Course Journals (Due April 8)**
+1. Account Set up
+2. Docker Set up 
+
+* **Quiz** on preparatory material **(On Jan 25)**
+
+* **Assignment 1:** _Data set selection and initial processing_ **(Due Feb 22)**
+
+* **Assignment 2:** _Differential Gene expression and preliminary ORA_ **(Due March 15)**
+
+* **Assignment 3:** _Data set Pathway and network analysis_ **(Due April 5)**
+
