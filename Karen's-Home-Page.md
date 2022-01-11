@@ -5,7 +5,7 @@ Welcome to the Karen_Kuang wiki!
 ## BCB420 Submissions
 * **Course Journals (Due April 8)**
 1. 
-2. Docker Set up 
+2.[Docker Set Up](https://github.com/bcb420-2022/Karen_Kuang/wiki/2.-Docker-Set-Up) 
 
 * **Quiz** on preparatory material **(On Jan 25)**
 
