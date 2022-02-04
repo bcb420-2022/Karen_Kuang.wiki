@@ -1,6 +1,5 @@
-### Data set selection and initial Processing 
-
 ## Objectives
+*
 
 ### Duration
 Estimated time: 4~5 days \
