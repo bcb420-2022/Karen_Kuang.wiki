@@ -4,7 +4,7 @@
 
 ### Duration
 Estimated time: 4~5 days \
-Actually spent: 
+Actually spent: \
 Work documented on: Feb 3rd, 
 
 ## Progress
