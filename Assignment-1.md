@@ -1,6 +1,7 @@
 ## See Full Report here
 
-[R Notebook html:](file:///Users/apple/bcb420_code/RNASeq-Data-Analysis-Notes.html) file:///Users/apple/bcb420_code/RNASeq-Data-Analysis-Notes.html
+[R Notebook html:](file:///Users/apple/bcb420_code/RNASeq-Data-Analysis-Notes.html)\
+ file:///Users/apple/bcb420_code/RNASeq-Data-Analysis-Notes.html
 
 ## Objectives
 1. Select an expression dataset of interest from [GEOmetadb](https://www.bioconductor.org/packages/release/bioc/html/GEOmetadb.html), the R package version of NCBI's Gene Expression Omnibus[(GEO)](https://www.ncbi.nlm.nih.gov/gds) repository.
@@ -11,14 +12,14 @@
 
 ### Duration
 Estimated time: 4~5 days \
-Actually spent: \
-Work documented on: Feb 3rd, 
+Actually spent: ~5 days \
+Work documented on: Feb 3rd, Feb 9th, Feb 16th
 
 ## Progress
 1. Review lecture material on dataset selection and cleaning.
 2. Set up an R notebook to document learning.
 
-**Compleated task**
+**Completed task**
 
 ## Conclusion 
 * 
@@ -28,3 +29,11 @@ Work documented on: Feb 3rd,
 
 ## References & Useful Resources
 - Week 3 and week 4 lecture material 
+- [GEOmetadb documentation](https://github.com/zhujack/GEOmetadb)
+- Zhu Y, Davis S, Stephens R, Meltzer PS, Chen Y. GEOmetadb: powerful
+  alternative search engine for the Gene Expression Omnibus. Bioinformatics.
+  2008 Dec 1;24(23):2798-800. doi: https://doi.org/10.1093/bioinformatics/btn520 , Epub 2008 Oct
+  7. PubMed PMID: 18842599; PubMed Central PMCID: PMC2639278.
+- Tumasian, R.A., Harish, A., Kundu, G. et al. Skeletal muscle transcriptome in healthy aging. Nat Commun 12, 2014 (2021). https://doi.org/10.1038/s41467-021-22168-2
+
+
