@@ -1,7 +1,8 @@
 ## See Full Report here
 
 [R Notebook html:](file:///Users/apple/bcb420_code/RNASeq-Data-Analysis-Notes.html)\
- file:///Users/apple/bcb420_code/RNASeq-Data-Analysis-Notes.html
+ file:///Users/apple/bcb420_code/RNASeq-Data-Analysis-Notes.html \
+[R Markdown code](https://github.com/bcb420-2022/Karen_Kuang/blob/main/RNASeq%20Data%20Analysis%20Notes.Rmd)
 
 ## Objectives
 1. Select an expression dataset of interest from [GEOmetadb](https://www.bioconductor.org/packages/release/bioc/html/GEOmetadb.html), the R package version of NCBI's Gene Expression Omnibus[(GEO)](https://www.ncbi.nlm.nih.gov/gds) repository.
