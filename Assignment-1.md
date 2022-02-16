@@ -37,8 +37,8 @@ Work documented on: Feb 3rd, Feb 9th, Feb 16th
    * I first checked to confirm that read counts in the raw file I obtained had already been converted to **log2-transformed counts for million** (CPM) by authors of the dataset.
    * Next, I proceeded to filter weakly expressed genes with lower counts: by **checking if there are features without at least 1 read per million in n of the samples.** Where **n** is the size of the smallest group of biological replicates. (This method is referenced from the lecture)
    * Roughly 3000 genes were removed using this method. (Note: this is more than that of the original publication, for their regression analysis, the authors only removed RNAs that were not expressed across ANY of the participants (total 568))
-5. ### Read Counts Filtering
-
+6. ### Data Normalization
+   * 
 
 
 
@@ -69,15 +69,21 @@ Work documented on: Feb 3rd, Feb 9th, Feb 16th
 
   > Moving forward, depending on their importance in differential gene expression analysis and pathway analysis (reference results in publication), I plan to re-include some of these unmapped genes IDs in the analysis. But first I need to find out which of them are deprecated, and which are simply documented elsewhere outside of HGNC. 
 
+* ### Data Normalization Options
+  > The goal of normalization is for differences in normalized read counts to represent differences in true gene expression. Since the actual product of gene expression is never measured, researchers consider the true expression of genes to be the amount of mRNA/cell it produces. (commonly used motivation for normalization: quote from [2018 paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6171491/))
+
+  > The **Trimmed Mean of the M-values [(TMM)](https://pubmed.ncbi.nlm.nih.gov/20196867/)** is a way of normalization by distribution/testing. For my chosen dataset, this method is picked by the authors. This approach compares distributions (read counts) across samples and is suitable for the experimental design of my chosen study. TMM chooses one sample as a reference, then calculate fold changes and absolute expression levels relative to that sample. 
+
 
 ## References & Useful Resources
 - Week 3 and week 4 lecture material 
 - [GEOmetadb documentation](https://github.com/zhujack/GEOmetadb)
 - Zhu Y, Davis S, Stephens R, Meltzer PS, Chen Y. GEOmetadb: powerful
   alternative search engine for the Gene Expression Omnibus. Bioinformatics.
-  2008 Dec 1;24(23):2798-800. doi: https://doi.org/10.1093/bioinformatics/btn520 , Epub 2008 Oct
+  2008 Dec 1;24(23):2798-800. doi: https://doi.org/10.1093/bioinformatics/btn520, Epub 2008 Oct
   7. PubMed PMID: 18842599; PubMed Central PMCID: PMC2639278.
 - Tumasian, R.A., Harish, A., Kundu, G. et al. Skeletal muscle transcriptome in healthy aging. Nat Commun 12, 2014 (2021). https://doi.org/10.1038/s41467-021-22168-2
-- Huang H, McGarvey PB, Suzek BE, et al. A comprehensive protein-centric ID mapping service for molecular data integration. Bioinformatics. 2011;27(8):1190-1191. doi:10.1093/bioinformatics/btr101
+- Huang H, McGarvey PB, Suzek BE, et al. A comprehensive protein-centric ID mapping service for molecular data integration. Bioinformatics. 2011;27(8):1190-1191. doi:https://doi.org/10.1093/bioinformatics/btr101
+- Evans C, Hardin J, Stoebel DM. Selecting between-sample RNA-Seq normalization methods from the perspective of their assumptions. Brief Bioinform. 2018;19(5):776-792. doi:https://doi.org/10.1093/bib/bbx008
 
 
