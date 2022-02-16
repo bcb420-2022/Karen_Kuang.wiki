@@ -1,4 +1,6 @@
-## See [Full Report](file:///Users/apple/Library/Mobile%20Documents/com~apple~CloudDocs/Complete%20RNASeq%20Data%20Analysis%20Notes.nb.html) here
+## See Full Report here
+
+[R Notebook html](file:///Users/apple/Library/Mobile%20Documents/com~apple~CloudDocs/Complete%20RNASeq%20Data%20Analysis%20Notes.nb.html)
 
 ## Objectives
 1. Select an expression dataset of interest from [GEOmetadb](https://www.bioconductor.org/packages/release/bioc/html/GEOmetadb.html), the R package version of NCBI's Gene Expression Omnibus[(GEO)](https://www.ncbi.nlm.nih.gov/gds) repository.
