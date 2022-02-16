@@ -38,21 +38,15 @@ Work documented on: Feb 3rd, Feb 9th, Feb 16th
    * Next, I proceeded to filter weakly expressed genes with lower counts: by **checking if there are features without at least 1 read per million in n of the samples.** Where **n** is the size of the smallest group of biological replicates. (This method is referenced from the lecture)
    * Roughly 3000 genes were removed using this method. (Note: this is more than that of the original publication, for their regression analysis, the authors only removed RNAs that were not expressed across ANY of the participants (total 568))
 6. ### Data Normalization
-   * 
+   * From the Nature Research's [Reporting Summary](https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-021-22168-2/MediaObjects/41467_2021_22168_MOESM2_ESM.pdf) of this experiment, I read that age and sex were the only covariates used in this study. Participants were split into two ~ five age groups for some analyses. Therefore, using the column names (sample labels) of my dataset, I grouped the samples by **Age** (5 age groups according to the study) and **Sex** (F/M). 
+   * Them, using the edgeR package, I created the **DEGList object** using a matrix of my data groupings and calculated normalization factors using the TMM ("trimmed mean") method. (same as the authors had done)
+7. ### Data Dispersion
+   * Referencing lecture material and a [Nature Protocols paper](https://www.nature.com/articles/nprot.2013.099) on count-based differential expression analysis, I produced several plot visualization of sequence data dispersion using the edgeR package. 
+     1. **Multiple Dimensional Scaling (MDS plot)** ---> visualizes overall correlation of each pair of data points 
+     2. **Biological Coefficient of Variation (BCV plot)** --->  *"common method"* calculates a dispersion value across all genes, while the *"tagwise method"* calculates gene-specific dispersions. For genes with relatively more counts, they will display smaller variations between samples than genes with fewer counts. 
+     3. **Mean-Variance Relationship (MV plot)** ---> represents estimated mean & variance for each gene, overlaid with binned variances and trended common dispersion. The negative binomial distribution is also represented in this function.
 
-
-
-
-
-
-
-
-
-
-**Completed task**
-
-## Conclusion 
-* 
+**Completed task** 
 
 ## Reflection & Outlook
 * ### SQL
@@ -78,6 +72,8 @@ Work documented on: Feb 3rd, Feb 9th, Feb 16th
 ## References & Useful Resources
 - Week 3 and week 4 lecture material 
 - [GEOmetadb documentation](https://github.com/zhujack/GEOmetadb)
+- [HGNC Consortium](https://www.genenames.org/)
+- [Ensembl IDs Database](https://uswest.ensembl.org/index.html)
 - Zhu Y, Davis S, Stephens R, Meltzer PS, Chen Y. GEOmetadb: powerful
   alternative search engine for the Gene Expression Omnibus. Bioinformatics.
   2008 Dec 1;24(23):2798-800. doi: https://doi.org/10.1093/bioinformatics/btn520, Epub 2008 Oct
@@ -85,5 +81,4 @@ Work documented on: Feb 3rd, Feb 9th, Feb 16th
 - Tumasian, R.A., Harish, A., Kundu, G. et al. Skeletal muscle transcriptome in healthy aging. Nat Commun 12, 2014 (2021). https://doi.org/10.1038/s41467-021-22168-2
 - Huang H, McGarvey PB, Suzek BE, et al. A comprehensive protein-centric ID mapping service for molecular data integration. Bioinformatics. 2011;27(8):1190-1191. doi:https://doi.org/10.1093/bioinformatics/btr101
 - Evans C, Hardin J, Stoebel DM. Selecting between-sample RNA-Seq normalization methods from the perspective of their assumptions. Brief Bioinform. 2018;19(5):776-792. doi:https://doi.org/10.1093/bib/bbx008
-
-
+- Anders, S., McCarthy, D., Chen, Y. et al. Count-based differential expression analysis of RNA sequencing data using R and Bioconductor. Nat Protoc 8, 1765–1786 (2013). https://doi.org/10.1038/nprot.2013.099
