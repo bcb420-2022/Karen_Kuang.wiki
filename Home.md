@@ -11,7 +11,7 @@ You can reach me by email at: kareen.kuang@mail.utoronto.ca
 
 * [Assignment 1](https://github.com/bcb420-2022/Karen_Kuang/wiki/Assignment-1): _Data set selection and initial processing_ **(Due Feb 15)**
 
-> Functional Annotation Database: **(Due March 1)**
+> Functional Annotation Database: [KEGG](https://github.com/bcb420-2022/Karen_Kuang/wiki/KEGG) **(Due March 1)**
 
 * **Assignment 2:** _Differential Gene expression and preliminary ORA_ **(Due March 15)**
 
