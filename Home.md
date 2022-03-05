@@ -13,7 +13,7 @@ You can reach me by email at: kareen.kuang@mail.utoronto.ca
 
 > Functional Annotation Database: [Journal Entry - KEGG](https://github.com/bcb420-2022/Karen_Kuang/wiki/KEGG) **(Due March 1)**
 
-> Pathway Enrichment Analysis: [Journal Entry - G-Profiler]() ***(DUe March 8)**
+> Pathway Enrichment Analysis: [Journal Entry - G-Profiler](https://github.com/bcb420-2022/Karen_Kuang/wiki/G-Profiler) **(Due March 8)**
 
 * **Assignment 2:** _Differential Gene expression and preliminary ORA_ **(Due March 15)**
 
