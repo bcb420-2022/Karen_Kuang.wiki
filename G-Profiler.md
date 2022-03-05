@@ -1,2 +1,2 @@
 ## Background:
-> Pathway enrichment 
+> Pathway enrichment analysis
