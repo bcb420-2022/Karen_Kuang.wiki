@@ -17,4 +17,4 @@ You can reach me by email at: kareen.kuang@mail.utoronto.ca
 
 * **[Assignment 2](https://github.com/bcb420-2022/Karen_Kuang/wiki/Assignment-2):** _Differential Gene expression and preliminary ORA_ **(Due March 15)**
 
-* **Assignment 3:** _Data set Pathway and network analysis_ **(Due April 5)**
+* **[Assignment 3](https://github.com/bcb420-2022/Karen_Kuang/wiki/Assignment-3):** _Data set Pathway and network analysis_ **(Due April 5)**
