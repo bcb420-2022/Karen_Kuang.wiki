@@ -5,8 +5,8 @@
 1. 
 
 ### Duration 
-Estimated time: 
-Actually spent: 
+Estimated time: \
+Actually spent: \
 Work documented on: 
 
 ***
