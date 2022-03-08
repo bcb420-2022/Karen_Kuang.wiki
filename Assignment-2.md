@@ -21,8 +21,8 @@
 * Are there publications that support some of the results from this analysis? If so how.
 
 ### Duration 
-Estimated time: 5 Days
-Actually spent: 
+Estimated time: 5 Days \
+Actually spent:  \
 Work documented on: March 7th, 
 
 ***
