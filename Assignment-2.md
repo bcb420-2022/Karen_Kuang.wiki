@@ -22,8 +22,8 @@
 
 ### Duration 
 Estimated time: 5 Days \
-Actually spent: 4.5 Days\
-Work documented on: March 7th, March 11th
+Actually spent: 5 Days\
+Work documented on: March 7th, March 11th, March 14th
 
 ***
 
