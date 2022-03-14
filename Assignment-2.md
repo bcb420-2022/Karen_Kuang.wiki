@@ -22,15 +22,16 @@
 
 ### Duration 
 Estimated time: 5 Days \
-Actually spent:  \
-Work documented on: March 7th, 
+Actually spent: 4.5 Days\
+Work documented on: March 7th, March 11th
 
 ***
 
 ## Progress
 1. ### Differential Expression Analysis in R
-   * 
-2. 
+   * We started off with extracting the normalized count data from previous analysis
+   
+2. ### Over-Representation Analysis in g:Profiler web browser
 
 
 
