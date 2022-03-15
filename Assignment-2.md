@@ -1,5 +1,5 @@
 ## See full report[[here]](https://github.com/bcb420-2022/Karen_Kuang/blob/main/A2_Yinni_Kuang.html)
-
+- Downloaded is required to view the html file, github only links to raw file. 
 
 ## Objectives (Project Outline)
 1. Using the normalized expression data created in Assignment #1, rank these genes according to differential expression. 
