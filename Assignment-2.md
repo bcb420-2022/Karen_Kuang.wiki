@@ -1,4 +1,4 @@
-## See full report here
+## See full report[[here]](https://github.com/bcb420-2022/Karen_Kuang/blob/main/A2_Yinni_Kuang.html)
 
 
 ## Objectives (Project Outline)
