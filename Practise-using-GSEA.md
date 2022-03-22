@@ -33,7 +33,7 @@ Enrichment Score (ES): 0.83312213\
 Normalized Enrichment Score (NES): 2.597086\
 
 > **Number of genes in its leading edge: 77**\
-(Note: The leading edge subset of a gene set is the subset of members that contribute most to the ES. For a + ES (such as the one shown above), the leading edge subset is the set of members that appear in the ranked list prior to the peak score. For a negative ES, it is the set of members that appear subsequent to the peak score.)
+(Note: The leading edge subset of a gene set is the subset of members that contribute most to the ES. For a + ES (such as the one shown above), the leading edge subset is the set of members that appear in the ranked list prior to the peak score. For a negative ES, it is the set of members that appear subsequent to the peak score. So how did we find this number? [GSEA User Guide](https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html?_Interpreting_GSEA_Results) explains each column of the output table, here is the explanation for "**Core Enrichment**": "Genes with a _Yes_ value in this column contribute to the leading-edge subset within the gene set. This is the subset of genes that contributes most to the enrichment result. Use the Leading Edge analysis to analyze the overlap between multiple leading-edge subsets". Hence the number of "_Yes_" labeled column under title "**Core Enrichment**" refers to the number of genes in the leading edge.)
 
 > **Top gene associated with this geneset: COL16A1** (ENSG00000084636), collagen type XVI alpha 1 chain.
 
