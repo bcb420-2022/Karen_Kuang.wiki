@@ -23,24 +23,20 @@
 
 > Is there evidence, i.e. publications, to support some of the results that you see?
 
-> Using your networks and results from the previous section choose :\
-a specific pathway or theme to investigate in more detail. Why did you choose this pathway or theme? Show the pathway or theme as a gene network or as a pathway diagram. Annotate the network or pathway with your original log-fold expression values and p-values to **show how it is affected** in your model. (Hint: if the theme or pathway is not from a database that has detailed mechanistic information like Reactome you can use apps like GeneMANIA or String to build the interaction network.)
-Sometimes the most interesting information is the gene that has no information. In this type of pathway analysis, we can only discover what we have already described previously in the literature or pathway databases. Often pathways found in one disease are applicable to other diseases so this technique can be very helpful. It is important to highlight any genes that are significantly differentially expressed in your model but are not annotated to any pathways. We refer to this set of genes as dark matter.
-
-Include a heatmap of any significant genes that are not annotated to any of the pathways returned in the enrichment analysis.
-Include a heatmap of any significant genes that are not annotated to any pathways in entire set of pathways used for the analysis.
+> Using your networks and results from the previous section choose a specific pathway or theme to investigate in more detail. Why did you choose this pathway or theme? Show the pathway or theme as a gene network or as a pathway diagram. Annotate the network or pathway with your original log-fold expression values and p-values to **show how it is affected** in your model. (Hint: if the theme or pathway is not from a database that has detailed mechanistic information like Reactome you can use apps like GeneMANIA or String to build the interaction network.)
 
 
 ### Duration 
-Estimated time: \
+Estimated time: 6 hrs
 Actually spent: \
-Work documented on: 
+Work documented on: April 3rd; April 5th
 
 ***
 
 ## Progress
-1. ### 
-   * 
+1. ### GSEA
+   * Perform non-thresholded analysis as practiced in the previous homework assignment.
+
 2. 
 
 
